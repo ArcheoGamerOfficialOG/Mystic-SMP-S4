@@ -1,0 +1,16 @@
+name: MysticSMP
+version: '1.0'
+main: mystic.MysticSMP
+api-version: '1.21'
+commands:
+  power:
+    description: Use your mystic power
+  realm:
+    description: Travel with nearby friends
+    usage: /realm <fae|shadow|home>
+  boss:
+    description: Summon the team boss
+    permission: mystic.boss
+permissions:
+  mystic.boss:
+    default: true

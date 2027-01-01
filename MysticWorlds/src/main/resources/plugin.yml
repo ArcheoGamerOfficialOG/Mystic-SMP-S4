@@ -1,0 +1,7 @@
+name: MysticWorlds
+version: '1.0'
+main: mysticworlds.MysticWorlds
+api-version: '1.21'
+commands:
+  explore:
+    usage: /explore <crystal|gloom|frost|home>
